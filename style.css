@@ -1,0 +1,156 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+/* ===== Navbar ===== */
+nav {
+  background: rgba(17, 24, 39, 0.95);
+  padding: 16px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #e5e7eb;
+  margin: 0 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* ===== Sections ===== */
+section {
+  max-width: 1000px;
+  margin: 60px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* ===== Home ===== */
+.home {
+  text-align: center;
+}
+
+.profile-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.profile-img {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #6366f1;
+  transition: transform 0.4s;
+}
+
+.profile-img:hover {
+  transform: scale(1.08);
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-top: 20px;
+  font-size: 1.4rem;
+}
+
+p {
+  font-size: 1rem;
+  color: #4b5563;
+  margin: 10px 0 20px;
+  line-height: 1.7;
+}
+
+/* ===== Social Links ===== */
+.social a {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 18px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(99,102,241,0.4);
+}
+
+/* ===== Page Buttons ===== */
+.page-links a {
+  display: inline-block;
+  margin: 8px;
+  padding: 12px 22px;
+  border-radius: 10px;
+  background: #111827;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.page-links a:hover {
+  background: #2563eb;
+}
+
+/* ===== Lists ===== */
+ul {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111827;
+  color: #9ca3af;
+  margin-top: 60px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .profile-container {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
